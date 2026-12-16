@@ -5,6 +5,21 @@
 I'm a Computer Science graduate passionate about backend development and building practical software applications.
 
 I enjoy solving problems, developing web applications, working with databases, and continuously improving my technical skills.
+### 🧪 Internship Experience
+
+**Learning Management System (LMS)**
+
+**Role:** Test Team Lead
+
+**Technologies:** Python, Django, SQLite
+
+- Led and coordinated the project testing team.
+- Developed test cases using Django's testing framework.
+- Tested models, forms and application business logic.
+- Identified and reported software defects.
+- Collaborated with team members to improve application quality.
+
+🔗 [View Project Repository](https://github.com/innocentvenky/Learning-Management-System)
 
 ### 🛠️ Technical Skills
 
