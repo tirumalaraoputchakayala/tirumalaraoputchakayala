@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Tirumala Rao Putchakayala 👋
 
-<!--
-**tirumalaraoputchakayala/tirumalaraoputchakayala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Backend Developer | Django | Django REST Framework
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate passionate about backend development and building practical software applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving problems, developing web applications, working with databases, and continuously improving my technical skills.
+
+### 🛠️ Technical Skills
+
+- **Programming Language:** Python
+- **Backend Development:** Django, Django REST Framework
+- **Frontend:** HTML5, CSS3
+- **Databases:** MySQL, SQLite, Oracle SQL
+- **Other Skills:** Software Testing, Git, GitHub
+
+### 🚀 Projects
+
+- **Learning Management System** – A web-based application developed using Python and Django.
+- **Bitcoin Analysis** – A Python project focused on Bitcoin data analysis.
+
+### 🌱 Currently Learning
+
+- Advanced Python
+- Django REST Framework
+- Data Structures and Algorithms
+- Database Management
+
+### 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/tirumala-rao-putchakayala/
+- GitHub: https://github.com/tirumalaraoputchakayala
